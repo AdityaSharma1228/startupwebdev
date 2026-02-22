@@ -1,0 +1,209 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0b0f1a;
+    color: white;
+}
+
+.top-nav {
+    background: #ffffff;
+    color: black;
+    padding: 15px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    width: 5%;
+    height: 5%;
+    border-radius: 5%;
+}
+
+.back-home {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    font-size: 120%;
+    font-style: dark;
+}
+
+.back-home:hover {
+    color: blue;
+}
+
+.steps {
+    background: #f4f4f4;
+    padding: 15px 8%;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    color: black;
+}
+
+.step {
+    background: #ddd;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+.step.active {
+    background: #2f6fed;
+    color: white;
+}
+
+.step-count {
+    margin-left: auto;
+    font-size: 14px;
+}
+
+.signup-section {
+    padding: 60px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.secure-box {
+    background: #1e293b;
+    padding: 15px 25px;
+    border-radius: 15px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.signup-card {
+    background: #f5f5f5;
+    color: black;
+    padding: 40px;
+    border-radius: 20px;
+    width: 400px;
+    text-align: center;
+}
+
+.signup-card h1 {
+    margin-bottom: 10px;
+}
+
+.google-btn {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    background: white;
+    margin: 20px 0;
+    cursor: pointer;
+}
+
+.divider {
+    margin: 20px 0;
+    font-size: 14px;
+}
+
+.phone-input {
+    display: flex;
+    gap: 10px;
+    margin: 10px 0 20px;
+}
+
+.phone-input select,
+.phone-input input {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+.phone-input input {
+    flex: 1;
+}
+
+.terms {
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.primary-btn {
+    width: 100%;
+    padding: 12px;
+    background: #2f6fed;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.signin-text {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.trust-box {
+    margin-top: 40px;
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    width: 400px;
+}
+
+.signup-footer {
+    background: #f4f4f4;
+    color: black;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+}
+
+.signup-footer a {
+    margin-right: 15px;
+    text-decoration: none;
+    color: #333;
+}
+
+/* ============================= */
+/* SIGNUP RESPONSIVE */
+/* ============================= */
+
+@media (max-width: 768px) {
+
+    .top-nav {
+        padding: 15px 20px;
+    }
+
+    .logo {
+        width: 80px;
+    }
+
+    .steps {
+        flex-wrap: wrap;
+        gap: 10px;
+        padding: 10px 20px;
+    }
+
+    .signup-card {
+        width: 90%;
+        padding: 30px 20px;
+    }
+
+    .trust-box {
+        width: 90%;
+    }
+
+    .signup-footer {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+
+    .phone-input {
+        flex-direction: column;
+    }
+
+    .phone-input select,
+    .phone-input input {
+        width: 100%;
+    }
+}
